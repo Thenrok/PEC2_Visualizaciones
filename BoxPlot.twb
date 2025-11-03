@@ -1,0 +1,763 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='data_cars' inline='true' name='federated.0q1vh260z2kh1t142ojv80ggwmww' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='data_cars' name='textscan.0lq8jd40ob700e12hpwxw1d21saz'>
+            <connection class='textscan' directory='C:/Users/ivan_/OneDrive/Desktop/Màster UOC/Master/Semestre 3/Visualización de datos/PEC2' filename='data_cars.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0lq8jd40ob700e12hpwxw1d21saz' name='data_cars.csv' table='[data_cars#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES' separator=';'>
+            <column datatype='string' name='Make' ordinal='0' />
+            <column datatype='string' name='Model' ordinal='1' />
+            <column datatype='date' date-parse-format='yyyy' name='Year' ordinal='2' />
+            <column datatype='string' name='Engine Fuel Type' ordinal='3' />
+            <column datatype='string' name='Engine HP' ordinal='4' />
+            <column datatype='string' name='Engine Cylinders' ordinal='5' />
+            <column datatype='string' name='Transmission Type' ordinal='6' />
+            <column datatype='string' name='Driven_Wheels' ordinal='7' />
+            <column datatype='string' name='Number of Doors' ordinal='8' />
+            <column datatype='string' name='Market Category' ordinal='9' />
+            <column datatype='string' name='Vehicle Size' ordinal='10' />
+            <column datatype='string' name='Vehicle Style' ordinal='11' />
+            <column datatype='integer' name='highway MPG' ordinal='12' />
+            <column datatype='integer' name='city mpg' ordinal='13' />
+            <column datatype='integer' name='Popularity' ordinal='14' />
+            <column datatype='integer' name='MSRP' ordinal='15' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;;&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Make</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Make]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Make</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Model</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Model]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Model</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Engine Fuel Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Engine Fuel Type]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Engine Fuel Type</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Engine HP</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Engine HP]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Engine HP</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Engine Cylinders</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Engine Cylinders]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Engine Cylinders</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Transmission Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Transmission Type]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Transmission Type</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Driven_Wheels</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Driven_Wheels]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Driven_Wheels</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number of Doors</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Number of Doors]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Number of Doors</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Market Category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Market Category]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Market Category</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Vehicle Size</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Vehicle Size]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Vehicle Size</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Vehicle Style</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Vehicle Style]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Vehicle Style</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>highway MPG</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[highway MPG]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>highway MPG</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>city mpg</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[city mpg]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>city mpg</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Popularity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Popularity]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>Popularity</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MSRP</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[MSRP]</local-name>
+            <parent-name>[data_cars.csv]</parent-name>
+            <remote-alias>MSRP</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Driven Wheels' datatype='string' hidden='true' name='[Driven_Wheels]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Engine Cylinders]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Engine Fuel Type]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Engine HP]' role='dimension' type='nominal' />
+      <column caption='Precio' datatype='integer' name='[MSRP]' role='measure' type='quantitative' />
+      <column caption='Marca' datatype='string' name='[Make]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Market Category]' role='dimension' type='nominal' />
+      <column caption='Modelo' datatype='string' name='[Model]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Number of Doors]' role='dimension' type='nominal' />
+      <column datatype='integer' hidden='true' name='[Popularity]' role='measure' type='quantitative' />
+      <column datatype='string' hidden='true' name='[Transmission Type]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Vehicle Size]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Vehicle Style]' role='dimension' type='nominal' />
+      <column caption='Año' datatype='date' name='[Year]' role='dimension' type='quantitative' />
+      <column caption='data_cars.csv' datatype='table' name='[__tableau_internal_object_id__].[data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE]' role='measure' type='quantitative' />
+      <column caption='City Mpg' datatype='integer' hidden='true' name='[city mpg]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[highway MPG]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='data_cars.csv' id='data_cars.csv_5AA25686BA184F0AB8F0DF3070E094AE'>
+            <properties context=''>
+              <relation connection='textscan.0lq8jd40ob700e12hpwxw1d21saz' name='data_cars.csv' table='[data_cars#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES' separator=';'>
+                  <column datatype='string' name='Make' ordinal='0' />
+                  <column datatype='string' name='Model' ordinal='1' />
+                  <column datatype='date' date-parse-format='yyyy' name='Year' ordinal='2' />
+                  <column datatype='string' name='Engine Fuel Type' ordinal='3' />
+                  <column datatype='string' name='Engine HP' ordinal='4' />
+                  <column datatype='string' name='Engine Cylinders' ordinal='5' />
+                  <column datatype='string' name='Transmission Type' ordinal='6' />
+                  <column datatype='string' name='Driven_Wheels' ordinal='7' />
+                  <column datatype='string' name='Number of Doors' ordinal='8' />
+                  <column datatype='string' name='Market Category' ordinal='9' />
+                  <column datatype='string' name='Vehicle Size' ordinal='10' />
+                  <column datatype='string' name='Vehicle Style' ordinal='11' />
+                  <column datatype='integer' name='highway MPG' ordinal='12' />
+                  <column datatype='integer' name='city mpg' ordinal='13' />
+                  <column datatype='integer' name='Popularity' ordinal='14' />
+                  <column datatype='integer' name='MSRP' ordinal='15' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Hoja 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Tableau Bold' fontsize='24'>Precios de los distintos modelos de vehículos por marca </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='data_cars' name='federated.0q1vh260z2kh1t142ojv80ggwmww' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0q1vh260z2kh1t142ojv80ggwmww'>
+            <column caption='Precio' datatype='integer' name='[MSRP]' role='measure' type='quantitative' />
+            <column caption='Marca' datatype='string' name='[Make]' role='dimension' type='nominal' />
+            <column caption='Modelo' datatype='string' name='[Model]' role='dimension' type='nominal' />
+            <column caption='Año' datatype='date' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[MSRP]' derivation='None' name='[none:MSRP:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Make]' derivation='None' name='[none:Make:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Model]' derivation='None' name='[none:Model:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Year]' derivation='Year' name='[yr:Year:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]'>
+            <groupfilter function='level-members' level='[none:Make:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:MSRP:qk]' field-type='quantitative' max='2319448' min='-75414' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]' value='50' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <lod column='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Model:nk]' />
+              <lod column='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]' />
+              <lod column='[federated.0q1vh260z2kh1t142ojv80ggwmww].[yr:Year:ok]' />
+            </encodings>
+            <reference-line axis-column='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:MSRP:qk]' boxplot-mark-exclusion='false' boxplot-whisker-type='standard' enable-instant-analytics='true' formula='average' id='refline0' label-type='automatic' probability='95' scope='per-cell' symmetric='false' value-column='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:MSRP:qk]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.25' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:MSRP:qk]</rows>
+        <cols>[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]</cols>
+      </table>
+      <simple-id uuid='{AC0336D1-DA96-4DAC-B469-BB832E032F6A}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' />
+      <datasources>
+        <datasource caption='data_cars' name='federated.0q1vh260z2kh1t142ojv80ggwmww' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0q1vh260z2kh1t142ojv80ggwmww'>
+        <column caption='Marca' datatype='string' name='[Make]' role='dimension' type='nominal' />
+        <column-instance column='[Make]' derivation='None' name='[none:Make:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='7' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='98000' id='5' type-v2='layout-basic' w='82400' x='800' y='1000'>
+              <zone h='98000' id='3' name='Hoja 1' w='82400' x='800' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98000' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='16000' x='83200' y='1000'>
+              <zone h='98000' id='8' name='Hoja 1' param='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]' type-v2='filter' w='16000' x='83200' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='10' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='9' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone h='98000' id='8' mode='checkdropdown' name='Hoja 1' param='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]' type-v2='filter' w='16000' x='83200' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='98000' id='3' is-fixed='true' name='Hoja 1' w='82400' x='800' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{2F89DA49-E612-4B63-8E44-35C11353FEDD}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Hoja 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='175'>
+            <card param='[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]</field>
+            <field>[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Model:nk]</field>
+            <field>[federated.0q1vh260z2kh1t142ojv80ggwmww].[tyr:Year:ok]</field>
+            <field>[federated.0q1vh260z2kh1t142ojv80ggwmww].[tyr:Year:qk]</field>
+            <field>[federated.0q1vh260z2kh1t142ojv80ggwmww].[yr:Year:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{44527AF4-0D36-4F7B-AAD2-8529DC08FE17}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Hoja 1'>
+          <zoom type='entire-view' />
+          <selection-collection>
+            <node-selection select-tuples='false'>
+              <oriented-node-reference orientation='horizontal'>
+                <node-reference>
+                  <fields>
+                    <field>[federated.0q1vh260z2kh1t142ojv80ggwmww].[none:Make:nk]</field>
+                  </fields>
+                  <multibucket>
+                    <bucket>&quot;Chevrolet&quot;</bucket>
+                  </multibucket>
+                </node-reference>
+                <page-reference />
+              </oriented-node-reference>
+            </node-selection>
+          </selection-collection>
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{D2DE5C8E-0F24-44E1-84CF-65AFD4D9B41F}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      OAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Hoja 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

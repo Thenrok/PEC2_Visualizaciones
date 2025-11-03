@@ -1,0 +1,288 @@
+﻿Marca;Estilo de vehículo;Estilo de vehículo número;Recuento de Precio
+Acura;2dr Hatchback;1;28
+Acura;4dr Hatchback;2;7
+Acura;4dr SUV;3;62
+Acura;Coupe;4;20
+Acura;Sedan;5;129
+Acura;Wagon;6;6
+Alfa Romeo;Convertible;7;2
+Alfa Romeo;Coupe;4;3
+Aston Martin;Convertible;7;36
+Aston Martin;Coupe;4;50
+Aston Martin;Sedan;5;7
+Audi;2dr Hatchback;1;2
+Audi;4dr SUV;3;55
+Audi;Convertible;7;47
+Audi;Coupe;4;38
+Audi;Sedan;5;161
+Audi;Wagon;6;25
+Bentley;Convertible;7;24
+Bentley;Coupe;4;25
+Bentley;Sedan;5;25
+BMW;2dr Hatchback;1;3
+BMW;4dr Hatchback;2;21
+BMW;4dr SUV;3;54
+BMW;Convertible;7;71
+BMW;Coupe;4;66
+BMW;Sedan;5;113
+BMW;Wagon;6;6
+Bugatti;Coupe;4;3
+Buick;4dr SUV;3;63
+Buick;Convertible;7;7
+Buick;Coupe;4;9
+Buick;Passenger Minivan;8;11
+Buick;Sedan;5;102
+Buick;Wagon;6;4
+Cadillac;4dr SUV;3;99
+Cadillac;Convertible;7;14
+Cadillac;Coupe;4;65
+Cadillac;Crew Cab Pickup;9;9
+Cadillac;Sedan;5;185
+Cadillac;Wagon;6;25
+Chevrolet;2dr Hatchback;1;4
+Chevrolet;2dr SUV;10;24
+Chevrolet;4dr Hatchback;2;68
+Chevrolet;4dr SUV;3;205
+Chevrolet;Cargo Minivan;11;21
+Chevrolet;Cargo Van;12;11
+Chevrolet;Convertible;7;47
+Chevrolet;Convertible SUV;13;6
+Chevrolet;Coupe;4;90
+Chevrolet;Crew Cab Pickup;9;151
+Chevrolet;Extended Cab Pickup;14;129
+Chevrolet;Passenger Minivan;8;48
+Chevrolet;Passenger Van;15;25
+Chevrolet;Regular Cab Pickup;16;114
+Chevrolet;Sedan;5;161
+Chevrolet;Wagon;6;19
+Chrysler;2dr Hatchback;1;3
+Chrysler;4dr SUV;3;7
+Chrysler;Convertible;7;26
+Chrysler;Coupe;4;6
+Chrysler;Passenger Minivan;8;31
+Chrysler;Sedan;5;95
+Chrysler;Wagon;6;19
+Dodge;2dr Hatchback;1;24
+Dodge;2dr SUV;10;22
+Dodge;4dr Hatchback;2;9
+Dodge;4dr SUV;3;83
+Dodge;Cargo Minivan;11;3
+Dodge;Cargo Van;12;27
+Dodge;Convertible;7;6
+Dodge;Coupe;4;71
+Dodge;Crew Cab Pickup;9;72
+Dodge;Extended Cab Pickup;14;62
+Dodge;Passenger Minivan;8;22
+Dodge;Passenger Van;15;5
+Dodge;Regular Cab Pickup;16;77
+Dodge;Sedan;5;111
+Dodge;Wagon;6;32
+Ferrari;Convertible;7;22
+Ferrari;Coupe;4;47
+FIAT;2dr Hatchback;1;20
+FIAT;4dr SUV;3;15
+FIAT;Convertible;7;14
+FIAT;Wagon;6;13
+Ford;2dr Hatchback;1;18
+Ford;2dr SUV;10;35
+Ford;4dr Hatchback;2;29
+Ford;4dr SUV;3;108
+Ford;Cargo Minivan;11;33
+Ford;Cargo Van;12;32
+Ford;Convertible;7;21
+Ford;Coupe;4;41
+Ford;Crew Cab Pickup;9;92
+Ford;Extended Cab Pickup;14;96
+Ford;Passenger Minivan;8;60
+Ford;Passenger Van;15;75
+Ford;Regular Cab Pickup;16;73
+Ford;Sedan;5;108
+Ford;Wagon;6;60
+Genesis;Sedan;5;3
+GMC;2dr SUV;10;26
+GMC;4dr SUV;3;181
+GMC;Cargo Minivan;11;6
+GMC;Cargo Van;12;25
+GMC;Crew Cab Pickup;9;104
+GMC;Extended Cab Pickup;14;82
+GMC;Passenger Minivan;8;6
+GMC;Passenger Van;15;23
+GMC;Regular Cab Pickup;16;62
+Honda;2dr Hatchback;1;24
+Honda;4dr Hatchback;2;80
+Honda;4dr SUV;3;137
+Honda;Convertible;7;7
+Honda;Coupe;4;73
+Honda;Crew Cab Pickup;9;23
+Honda;Passenger Minivan;8;15
+Honda;Sedan;5;90
+HUMMER;4dr SUV;3;10
+HUMMER;Crew Cab Pickup;9;7
+Hyundai;2dr Hatchback;1;56
+Hyundai;4dr Hatchback;2;30
+Hyundai;4dr SUV;3;70
+Hyundai;Coupe;4;35
+Hyundai;Passenger Minivan;8;5
+Hyundai;Sedan;5;107
+Infiniti;4dr SUV;3;95
+Infiniti;Convertible;7;21
+Infiniti;Coupe;4;54
+Infiniti;Sedan;5;160
+Kia;4dr Hatchback;2;21
+Kia;4dr SUV;3;65
+Kia;Coupe;4;7
+Kia;Passenger Minivan;8;15
+Kia;Sedan;5;85
+Kia;Wagon;6;38
+Lamborghini;Convertible;7;21
+Lamborghini;Coupe;4;31
+Land Rover;2dr SUV;10;12
+Land Rover;4dr SUV;3;128
+Land Rover;Convertible SUV;13;3
+Lexus;4dr Hatchback;2;3
+Lexus;4dr SUV;3;70
+Lexus;Convertible;7;9
+Lexus;Coupe;4;20
+Lexus;Sedan;5;99
+Lexus;Wagon;6;1
+Lincoln;4dr SUV;3;68
+Lincoln;Coupe;4;12
+Lincoln;Crew Cab Pickup;9;11
+Lincoln;Sedan;5;67
+Lincoln;Wagon;6;6
+Lotus;Convertible;7;8
+Lotus;Coupe;4;21
+Maserati;4dr SUV;3;2
+Maserati;Convertible;7;18
+Maserati;Coupe;4;17
+Maserati;Sedan;5;21
+Maybach;Convertible;7;2
+Maybach;Sedan;5;14
+Mazda;2dr Hatchback;1;11
+Mazda;2dr SUV;10;12
+Mazda;4dr Hatchback;2;41
+Mazda;4dr SUV;3;119
+Mazda;Convertible;7;31
+Mazda;Coupe;4;27
+Mazda;Extended Cab Pickup;14;50
+Mazda;Passenger Minivan;8;19
+Mazda;Regular Cab Pickup;16;29
+Mazda;Sedan;5;82
+Mazda;Wagon;6;2
+McLaren;Convertible;7;1
+McLaren;Coupe;4;4
+Mercedes-Benz;4dr Hatchback;2;3
+Mercedes-Benz;4dr SUV;3;73
+Mercedes-Benz;Cargo Minivan;11;1
+Mercedes-Benz;Convertible;7;55
+Mercedes-Benz;Coupe;4;59
+Mercedes-Benz;Passenger Minivan;8;1
+Mercedes-Benz;Sedan;5;144
+Mercedes-Benz;Wagon;6;17
+Mitsubishi;2dr Hatchback;1;30
+Mitsubishi;4dr Hatchback;2;31
+Mitsubishi;4dr SUV;3;79
+Mitsubishi;Cargo Minivan;11;1
+Mitsubishi;Convertible;7;7
+Mitsubishi;Crew Cab Pickup;9;9
+Mitsubishi;Extended Cab Pickup;14;7
+Mitsubishi;Passenger Minivan;8;1
+Mitsubishi;Regular Cab Pickup;16;4
+Mitsubishi;Sedan;5;44
+Nissan;2dr Hatchback;1;7
+Nissan;4dr Hatchback;2;56
+Nissan;4dr SUV;3;121
+Nissan;Cargo Minivan;11;6
+Nissan;Convertible;7;36
+Nissan;Convertible SUV;13;3
+Nissan;Coupe;4;86
+Nissan;Crew Cab Pickup;9;74
+Nissan;Extended Cab Pickup;14;50
+Nissan;Passenger Minivan;8;18
+Nissan;Regular Cab Pickup;16;10
+Nissan;Sedan;5;81
+Nissan;Wagon;6;10
+Oldsmobile;4dr SUV;3;7
+Oldsmobile;Convertible;7;1
+Oldsmobile;Coupe;4;31
+Oldsmobile;Passenger Minivan;8;15
+Oldsmobile;Sedan;5;85
+Oldsmobile;Wagon;6;11
+Plymouth;2dr Hatchback;1;21
+Plymouth;4dr Hatchback;2;8
+Plymouth;Convertible;7;3
+Plymouth;Coupe;4;7
+Plymouth;Passenger Minivan;8;16
+Plymouth;Sedan;5;18
+Plymouth;Wagon;6;9
+Pontiac;2dr Hatchback;1;9
+Pontiac;4dr Hatchback;2;9
+Pontiac;4dr SUV;3;16
+Pontiac;Convertible;7;21
+Pontiac;Coupe;4;43
+Pontiac;Passenger Minivan;8;26
+Pontiac;Sedan;5;58
+Pontiac;Wagon;6;4
+Porsche;2dr Hatchback;1;5
+Porsche;4dr SUV;3;22
+Porsche;Convertible;7;39
+Porsche;Coupe;4;48
+Porsche;Sedan;5;22
+Rolls-Royce;Convertible;7;5
+Rolls-Royce;Coupe;4;6
+Rolls-Royce;Sedan;5;20
+Saab;2dr Hatchback;1;7
+Saab;4dr Hatchback;2;18
+Saab;4dr SUV;3;13
+Saab;Convertible;7;22
+Saab;Sedan;5;29
+Saab;Wagon;6;22
+Scion;2dr Hatchback;1;18
+Scion;4dr Hatchback;2;18
+Scion;Coupe;4;12
+Scion;Sedan;5;2
+Scion;Wagon;6;10
+Spyker;Convertible;7;1
+Spyker;Coupe;4;2
+Subaru;2dr Hatchback;1;6
+Subaru;4dr Hatchback;2;32
+Subaru;4dr SUV;3;103
+Subaru;Coupe;4;23
+Subaru;Crew Cab Pickup;9;15
+Subaru;Sedan;5;72
+Subaru;Wagon;6;5
+Suzuki;2dr Hatchback;1;7
+Suzuki;2dr SUV;10;7
+Suzuki;4dr Hatchback;2;35
+Suzuki;4dr SUV;3;112
+Suzuki;Convertible SUV;13;17
+Suzuki;Crew Cab Pickup;9;11
+Suzuki;Extended Cab Pickup;14;12
+Suzuki;Sedan;5;105
+Suzuki;Wagon;6;45
+Tesla;Sedan;5;18
+Toyota;2dr Hatchback;1;25
+Toyota;4dr Hatchback;2;63
+Toyota;4dr SUV;3;125
+Toyota;Convertible;7;15
+Toyota;Coupe;4;52
+Toyota;Crew Cab Pickup;9;103
+Toyota;Extended Cab Pickup;14;135
+Toyota;Passenger Minivan;8;67
+Toyota;Regular Cab Pickup;16;23
+Toyota;Sedan;5;99
+Toyota;Wagon;6;39
+Volkswagen;2dr Hatchback;1;172
+Volkswagen;4dr Hatchback;2;120
+Volkswagen;4dr SUV;3;50
+Volkswagen;Convertible;7;130
+Volkswagen;Coupe;4;4
+Volkswagen;Passenger Minivan;8;41
+Volkswagen;Sedan;5;226
+Volkswagen;Wagon;6;66
+Volvo;2dr Hatchback;1;6
+Volvo;4dr SUV;3;71
+Volvo;Convertible;7;3
+Volvo;Coupe;4;3
+Volvo;Sedan;5;100
+Volvo;Wagon;6;98
